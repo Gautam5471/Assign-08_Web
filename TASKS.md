@@ -9,6 +9,6 @@
 - [x] Phase 3: React + Vite + Tailwind + Leaflet frontend (Landing, Intelligence Dashboard, Analysis History, About & Methodology) + `npm run build` passed
 - [x] Phase 4 (Code): Gemini AI (`Terra Assistant`) & Supabase PostgreSQL persistence (`supabase_schema.sql`) implemented
 - [ ] Phase 4 (Credentials): Configure `.env` with `GEMINI_API_KEY`, `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY` & verify live E2E
-- [ ] Phase 5: Create & push public GitHub repo `terradrishti-ai`, deploy backend to Render, deploy frontend to Vercel, verify live URLs
+- [ ] Phase 5: Push to public GitHub repo `Gautam5471/Assign-08_Web`, deploy backend to Render, deploy frontend to Vercel, verify live URLs
 - [ ] Phase 6: Capture live screenshots for `README.md`, deploy/update developer portfolio & custom domain
 - [ ] Phase 7: Developer records & uploads YouTube presentation and submits assignment

@@ -37,4 +37,4 @@
 
 ## 7:40–8:00 — Conclusion
 *[Screen: Show GitHub Repo, Live URL, and Portfolio]*  
-> "All code, documentation, and tests are available in my public GitHub repository `terradrishti-ai`, linked from my personal developer portfolio. Thank you for watching!"
+> "All code, documentation, and tests are available in my public GitHub repository `Assign-08_Web`, linked from my personal developer portfolio. Thank you for watching!"

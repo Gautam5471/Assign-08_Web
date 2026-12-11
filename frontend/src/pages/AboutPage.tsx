@@ -117,9 +117,19 @@ export const AboutPage: React.FC = () => {
         </ul>
       </section>
 
-      <div className="text-xs text-[#94A3B8] pt-2">
-        Developed by <strong className="text-[#F8FAFC]">Gautam Kumar</strong> &bull; Assignment-8:
-        AI-Powered Startup Replication Challenge
+      <div className="text-xs text-[#94A3B8] pt-2 flex flex-wrap items-center justify-between gap-2">
+        <span>
+          Developed by <strong className="text-[#F8FAFC]">Gautam Kumar</strong> &bull;
+          Assignment-8: AI-Powered Startup Replication Challenge
+        </span>
+        <a
+          href="https://github.com/Gautam5471/Assign-08_Web"
+          target="_blank"
+          rel="noreferrer"
+          className="text-[#38BDF8] hover:underline font-medium"
+        >
+          GitHub Repository (Assign-08_Web) &rarr;
+        </a>
       </div>
     </div>
   );

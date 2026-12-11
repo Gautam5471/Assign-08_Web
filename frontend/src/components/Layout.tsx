@@ -71,7 +71,7 @@ export const Layout: React.FC<LayoutProps> = ({ children }) => {
             <span className="text-[#10B981] font-medium">Agriculture</span>
           </div>
           <a
-            href="https://github.com/Gautam5471/terradrishti-ai"
+            href="https://github.com/Gautam5471/Assign-08_Web"
             target="_blank"
             rel="noreferrer"
             className="flex items-center gap-2 text-[#94A3B8] hover:text-[#38BDF8] transition-colors pt-1"

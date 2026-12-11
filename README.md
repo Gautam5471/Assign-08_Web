@@ -112,7 +112,7 @@ Run `backend/supabase_schema.sql` in your Supabase SQL Editor to create the `ana
 
 ## 13. Deployment & Links
 
-- **GitHub Repository:** https://github.com/Gautam5471/terradrishti-ai
+- **GitHub Repository:** https://github.com/Gautam5471/Assign-08_Web
 - **Live Frontend URL:** *Pending Vercel deployment*
 - **Live Backend URL:** *Pending Render deployment*
 - **Personal Portfolio:** *Pending custom domain connection* (`portfolio/index.html`)
