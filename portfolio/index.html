@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gautam Kumar — Developer Portfolio</title>
+    <style>
+      :root {
+        --bg: #080d16;
+        --card: #111827;
+        --border: #1e293b;
+        --emerald: #10b981;
+        --sky: #38bdf8;
+        --text: #f8fafc;
+        --muted: #94a3b8;
+      }
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        font-family: Inter, system-ui, -apple-system, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+        padding: 2rem 1rem;
+      }
+      .container { max-width: 920px; margin: 0 auto; display: grid; gap: 1.5rem; }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 1.75rem;
+      }
+      h1 { font-size: 2rem; font-weight: 700; }
+      h2 { font-size: 1.15rem; font-weight: 600; margin-bottom: 0.75rem; color: var(--text); }
+      p, li { color: var(--muted); font-size: 0.95rem; }
+      .subtitle { color: var(--sky); font-weight: 500; margin-top: 0.25rem; }
+      .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
+      .tag {
+        background: #0f172a;
+        border: 1px solid var(--border);
+        color: var(--text);
+        padding: 0.25rem 0.7rem;
+        border-radius: 999px;
+        font-size: 0.8rem;
+      }
+      .links { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1rem; }
+      .btn {
+        display: inline-block;
+        padding: 0.55rem 1rem;
+        border-radius: 8px;
+        text-decoration: none;
+        font-size: 0.88rem;
+        font-weight: 600;
+      }
+      .btn-primary { background: var(--emerald); color: #022c22; }
+      .btn-secondary { background: #0f172a; color: var(--text); border: 1px solid var(--border); }
+      ul { padding-left: 1.2rem; display: grid; gap: 0.4rem; }
+    </style>
+  </head>
+  <body>
+    <main class="container">
+      <section class="card">
+        <h1>Gautam Kumar</h1>
+        <p class="subtitle">Full-Stack &amp; AI/Geospatial Developer</p>
+        <p style="margin-top: 0.75rem;">
+          Building practical, data-grounded web applications combining Python, FastAPI, React,
+          geospatial remote sensing, and modern AI APIs.
+        </p>
+        <div class="links">
+          <a class="btn btn-primary" href="https://github.com/Gautam5471" target="_blank" rel="noreferrer">
+            GitHub Profile
+          </a>
+          <a class="btn btn-secondary" href="https://github.com/Gautam5471/terradrishti-ai" target="_blank" rel="noreferrer">
+            TerraDrishti AI Repo
+          </a>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Education &amp; Technical Skills</h2>
+        <p style="margin-bottom: 0.75rem;">
+          Computer Science / Software Engineering Student — Assignment-8: AI-Powered Startup Replication Challenge (2026).
+        </p>
+        <div class="tags">
+          <span class="tag">Python</span>
+          <span class="tag">FastAPI</span>
+          <span class="tag">React &amp; TypeScript</span>
+          <span class="tag">Tailwind CSS</span>
+          <span class="tag">Leaflet</span>
+          <span class="tag">Rasterio &amp; STAC</span>
+          <span class="tag">NumPy</span>
+          <span class="tag">PostgreSQL / Supabase</span>
+          <span class="tag">Google Gemini API</span>
+          <span class="tag">Vercel &amp; Render</span>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Featured Project: TerraDrishti AI</h2>
+        <p style="margin-bottom: 0.75rem;">
+          <strong>Earth Intelligence. Smarter Decisions.</strong> — An Agriculture Intelligence
+          platform inspired by SatSure that computes real Copernicus Sentinel-2 NDVI over any
+          selected region in India, pairs it with Open-Meteo weather, and provides evidence-grounded
+          Gemini AI explanations with full metadata traceability.
+        </p>
+        <ul>
+          <li>Real Sentinel-2 L2A windowed spectral processing (B04 Red, B08 NIR, SCL cloud mask)</li>
+          <li>Interactive React Leaflet map with georeferenced NDVI overlay &amp; opacity control</li>
+          <li>Terra Assistant (Gemini AI) supporting English &amp; Hindi with zero hallucinated metrics</li>
+          <li>Supabase PostgreSQL persistence &amp; Evidence Traceability Panel</li>
+        </ul>
+        <div class="links">
+          <a class="btn btn-primary" href="https://github.com/Gautam5471/terradrishti-ai" target="_blank" rel="noreferrer">
+            GitHub Repository
+          </a>
+          <!-- Update Live URL and YouTube Demo URL after deployment and recording -->
+          <span class="btn btn-secondary">Live Deployment: Pending Vercel/Render URL</span>
+          <span class="btn btn-secondary">YouTube Demo: Pending Upload</span>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
