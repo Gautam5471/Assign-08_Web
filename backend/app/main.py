@@ -19,6 +19,7 @@ app = FastAPI(
 allowed_origins = [
     "http://localhost:5173",
     "http://127.0.0.1:5173",
+    "https://assign-08-web.vercel.app",
 ]
 if settings.FRONTEND_URL:
     for origin in settings.FRONTEND_URL.split(","):
