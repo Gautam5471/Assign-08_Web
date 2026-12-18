@@ -126,4 +126,3 @@ Run `backend/supabase_schema.sql` in your Supabase SQL Editor to create the `ana
 ---
 
 **Developer:** Gautam Kumar • **License:** [MIT](LICENSE)
-# Assign-08_Web

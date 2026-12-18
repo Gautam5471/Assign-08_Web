@@ -133,17 +133,41 @@ def generate_terra_insights(req: AIInsightsRequest) -> AIInsightsResponse:
         )
 
     try:
-        client = genai.Client(api_key=api_key.strip())
-        prompt = _build_evidence_prompt(req)
-        response = client.models.generate_content(
-            model=settings.GEMINI_MODEL,
-            contents=prompt,
-            config=types.GenerateContentConfig(
-                response_mime_type="application/json",
-                temperature=0.2,
-                max_output_tokens=1024,
-            ),
+        client = genai.Client(
+            api_key=api_key.strip(),
+            http_options=types.HttpOptions(timeout=12000),
         )
+        prompt = _build_evidence_prompt(req)
+
+        primary_model = settings.GEMINI_MODEL.strip() or "gemini-3.5-flash-lite"
+        candidate_models = [primary_model]
+        for fallback in ("gemini-3.1-flash-lite", "gemini-3.5-flash"):
+            if fallback not in candidate_models:
+                candidate_models.append(fallback)
+
+        response = None
+        used_model = primary_model
+        last_exc: Exception | None = None
+
+        for model_name in candidate_models:
+            try:
+                response = client.models.generate_content(
+                    model=model_name,
+                    contents=prompt,
+                    config=types.GenerateContentConfig(
+                        response_mime_type="application/json",
+                        temperature=0.2,
+                        max_output_tokens=1024,
+                    ),
+                )
+                used_model = model_name
+                break
+            except Exception as exc:
+                last_exc = exc
+                continue
+
+        if response is None:
+            raise last_exc or RuntimeError("All Gemini candidate models failed.")
 
         raw_text = (response.text or "").strip()
         parsed = json.loads(raw_text)
@@ -157,7 +181,7 @@ def generate_terra_insights(req: AIInsightsRequest) -> AIInsightsResponse:
         )
         return AIInsightsResponse(
             status="ok",
-            model=settings.GEMINI_MODEL,
+            model=used_model,
             language=req.language,
             insights=structured,
             deterministic_summary=det_summary,
